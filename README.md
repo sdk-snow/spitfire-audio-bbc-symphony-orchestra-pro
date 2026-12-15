@@ -74,3 +74,4 @@ Yes, as long as both machines point the library path at the same sample folder s
 BBC Symphony Orchestra is a trademark of the BBC, used under licence. Spitfire Audio is a trademark of Spitfire Audio Holdings Ltd. Windows is a trademark of Microsoft Corporation. Sample content and plugin builds are distributed by Spitfire Audio; this page documents release history only.
 
 <!-- m:dc6d02d95d -->
+
